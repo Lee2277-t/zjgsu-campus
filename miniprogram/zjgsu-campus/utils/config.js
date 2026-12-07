@@ -9,7 +9,7 @@
 //   reports     —— 举报记录
 //   posts       —— 论坛帖子（含 courseId / courseName / authorOpenid）
 //   reviews     —— 课程评价
-//   courses     —— 同学共建课程（官方 928 门课在前端 seed 里，这里只存同学新加的课）
+//   courses     —— 同学共建课程（归档版已移除教务 seed，这里只存同学新加的课）
 //   admins      —— 审核员名册
 //   favorites   —— 收藏（_id = openid，一个人一条）
 //   market      —— 失物招领 / 二手交易
@@ -35,7 +35,7 @@ module.exports = {
   CLOUD_ENV: 'cloud1-your-env-id',
   // 示例内容开关：false = 不再灌入/展示 16 条示例帖和 14 条示例评价。
   // 关掉后：新环境不再灌种子；本地缓存与云端拉回的示例帖在展示层自动过滤。
-  // 课程库（928 门课）不受影响，始终保留。
+  // 归档版没有附带任何课程数据；要恢复浏览功能请自备课程 seed。
   KEEP_SEED_CONTENTS: false,
 
   // 浏览数的显示门槛：低于这个数**不显示**。
