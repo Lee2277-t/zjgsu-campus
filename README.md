@@ -75,7 +75,7 @@ pnpm dev
 
 ## 许可
 
-AGPL-3.0-only，见 [LICENSE](LICENSE)。仅作学习与纪念用途；其中涉及的校名、课程名、教师名录等为公开信息，不代表任何官方立场。
+MIT，见 [LICENSE](LICENSE)。仅作学习与纪念用途；其中涉及的校名、课程名、教师名录等为公开信息，不代表任何官方立场。
 
 ---
 
@@ -91,4 +91,4 @@ This repository is **an archive, not a live product**. The cloud environment is 
 
 Credentials, cloud environment IDs, user openids and scraped production data were removed before publication; the appid is `touristappid` and the environment ID is a placeholder. To run the cloud features you would need your own WeChat Cloud environment.
 
-AGPL-3.0-only licensed. Archived for learning and commemoration.
+MIT licensed. Archived for learning and commemoration.
