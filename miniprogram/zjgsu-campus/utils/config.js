@@ -62,12 +62,12 @@ module.exports = {
   SUBMSG: {
     // 「留言回复通知」：回复人 / 文章标题 / 回复内容 / 更新时间
     // 字段得是 thing1 / thing2 / thing3 / time4
-    comment: 'Wl9-nyb5A8TgkqWuVQMkZEbB3znrOPvxgX-AKuhVjrk',
+    comment: 'YOUR_TEMPLATE_ID_COMMENT',
     // 「评论回复通知」：回复者 / 原评论 / 回复内容 / 更新时间
     // 字段得是 thing1 / thing2 / thing3 / time4（和上面那条同名不同内容：这格第二格是「原评论」）
-    reply: 'eidM0dYYAqlFapVyvT144sSUK0pxginWmItFAcgN-ZY',
+    reply: 'YOUR_TEMPLATE_ID_REPLY',
     // 「新信件提醒」：提醒内容 / 温馨提示 / 更新时间（thing1 / thing2 / time3）
-    chat: '005M-ET7zREZMxsyx0Gqy9Oe-FCmTvjtdzwPgMXRliQ'
+    chat: 'YOUR_TEMPLATE_ID_CHAT'
   },
 
   // 审核员白名单（前端展示用：决定「我的」页显不显示内容审核 / 复制身份 ID / 环境自检）。
